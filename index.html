@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Snake - Modern Arcade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>RABBIT<span>DASH</span></h1>
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="label">YUMURTA</span>
+                    <span id="score" class="value">000</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">REKOR</span>
+                    <span id="high-score" class="value">000</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-wrapper">
+            <div id="game-overlay" class="overlay">
+                <div class="overlay-content">
+                    <h2 id="overlay-title">KOŞMAYA HAZIR MISIN?</h2>
+                    <p id="overlay-msg">Ok tuşlarını kullanarak tavşanı yönet ve yumurtaları topla!</p>
+                    <button id="start-btn">HAYDİ BAŞLA!</button>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+        </div>
+
+        <footer>
+            <div class="controls-hint">
+                <div class="key">↑</div>
+                <div class="key-row">
+                    <div class="key">←</div>
+                    <div class="key">↓</div>
+                    <div class="key">→</div>
+                </div>
+                <span>YÖN TUŞLARI</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
